@@ -55,7 +55,7 @@ This workflow sends each hiring manager a weekly email overview of their open ro
 
 * Breezy HR API token with access to positions, candidates, teams, and events.
 * SMTP (e.g., Gmail) configured in n8n for sending emails.
-* n8n instance (cloud or self-hosted) with HTTP Header Auth and SMTP credentials.
+* [n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi) (cloud or self-hosted) with HTTP Header Auth and SMTP credentials.
 
 ---
 
